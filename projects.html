@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Sara Whittington</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-content">
+      <p class="site-name">Sara Whittington</p>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="about.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <h1>My Projects</h1>
+
+    <div class="project-grid">
+      <article class="card">
+        <h2>One Chicago Show Guide</h2>
+        <p>I made this guide to help visitors pick which show to try first.</p>
+        <button id="shows-button" type="button"
+                aria-expanded="false" aria-controls="shows" hidden>
+          Show the guide
+        </button>
+        <ul id="shows">
+          <li><strong>Chicago Med:</strong> Start here if you like emergency
+            room stories and difficult decisions about patient care.</li>
+          <li><strong>Chicago Fire:</strong> Start here if you like rescue
+            stories and want to follow a crew that works together under pressure.</li>
+          <li><strong>Chicago P.D.:</strong> Start here if you like investigations
+            and stories about detectives working through difficult cases.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Feedback Form Demo</h2>
+        <p>I built a form that checks for a name, a valid email address,
+          and a message with at least 10 characters. The feedback tells the
+          visitor what to fix before they try again.</p>
+        <p><a href="about.html#feedback">Try the feedback form</a></p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
