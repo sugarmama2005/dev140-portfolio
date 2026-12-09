@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About &amp; Contact | Sara Whittington</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-content">
+      <p class="site-name">Sara Whittington</p>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html" aria-current="page">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <h1>About &amp; Contact</h1>
+    <p>I’m Sara Whittington, a student learning how to build websites.
+      I chose One Chicago for my capstone because I wanted to build
+      something around shows I enjoy watching.</p>
+
+    <section id="feedback" aria-labelledby="feedback-heading">
+      <h2>Portfolio Feedback</h2>
+      <p>Which show would you watch first? Use sample information to try
+        this form. It checks your entries in the browser as a class demo.</p>
+
+      <form id="feedback-form" novalidate>
+        <label for="visitor-name">Name (required)</label>
+        <input id="visitor-name" type="text" autocomplete="name" required>
+
+        <label for="visitor-email">Email (required)</label>
+        <input id="visitor-email" type="email" autocomplete="email" required>
+
+        <label for="visitor-message">Message (at least 10 characters)</label>
+        <textarea id="visitor-message" rows="5" required></textarea>
+
+        <button type="submit">Check feedback</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
